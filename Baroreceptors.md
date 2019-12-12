@@ -6,7 +6,7 @@ Fingermanschetten (Continual Noninvasive arterial pressure, CNAP), der
 systolische BP aber auch indirekt über die Laufzeit (Pulse Transit Time,
 PTT) von EKG-R-Zacke zu Peak des Pulsoximeters in der Peripherie bestimmen.
 
-
+#### https://books.google.de/books/about/Biofeedback_Third_Edition.html?id=JaFaQEWan3kC&redir_esc=y
 > Inspiration during paced breathing increases heart rate:
 The "vagus nerve in humans evolved into two pathways: One, more
 primitive and older in evolutionary terms, originates in the dorsal
@@ -24,8 +24,9 @@ heart rate speeds up. Upon exhalation, the vagal brake is reapplied and
 slows the rate down again. (Gevirtz et al. Cardiorespiratory Measurement
 and Assessment in Applied Psychophysiology in Biofeedback a
 Practitioners Guide p92f)
-##### https://books.google.de/books/about/Biofeedback_Third_Edition.html?id=JaFaQEWan3kC&redir_esc=y
 
+
+#### https://www.biorxiv.org/content/10.1101/405902v4.full
 Der Herzschlag steuert direkt den Blutdruck, reguliert über u.a.
 Barorezeptoren natürlich. Da zeigen sich zwei interessante Befunde
 
@@ -37,16 +38,17 @@ blood may exert a direct effect in the muscle activity. Interestingly,
 the afferent discharge of muscle spindles is modulated by arterial
 pulsations.
 
-##### https://www.biorxiv.org/content/10.1101/405902v4.full
 
+
+#### https://www.ncbi.nlm.nih.gov/pubmed/25101009
 Und viel spannender: Figure 4B of Santarnecchi et al. 2014 zeigt eine
 signifikante Korrelation zwischen trait systolic BP und trait MEP
 während sham-tDCS (n=13 Probanden).
 
-#### https://www.ncbi.nlm.nih.gov/pubmed/25101009
 
 
-##### https://doi.org/10.1152/ajpregu.1985.249.6.R672
+
+#### https://doi.org/10.1152/ajpregu.1985.249.6.R672
 GABA-mediated baroreceptor inhibition of reticulospinal neurons
 
 > GABA or a related substance mediates the inhibition of PGCL reticulospinal neurons resulting from the activation of arterial baroreceptors.
