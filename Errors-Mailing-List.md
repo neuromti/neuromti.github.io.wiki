@@ -1,1 +1,0 @@
-[Loss of License](https://github.com/translationalneurosurgery/translationalneurosurgery.github.io/wiki/Tyromotion)
