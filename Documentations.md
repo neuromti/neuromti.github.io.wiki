@@ -1,0 +1,5 @@
+- Localite / MagVenture TMS Stimulation https://ctrl-localite.readthedocs.io/en/latest/
+- multichannelsystems STG400x https://ctrl-stg4000.readthedocs.io/en/latest/
+- Reiz visual and auditory stimulation https://reiz.readthedocs.io/en/latest/
+- LieSL labstreaminglayer wrapper https://pyliesl.readthedocs.io/en/latest/
+- LuckyLoop rt-signalprocessor https://nc-loop.github.io/client.html
