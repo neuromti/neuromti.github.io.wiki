@@ -4,7 +4,11 @@ Please try to follow this naming-scheme.
 
 ### study-unique
 
-the protocol and script to run a specific study, e.g.: `study-breathing-fes`, `study-inauditas-1`
+the protocol and script to run a specific study with healthy subjects, e.g.: `study-breathing-fes`, `study-inauditas-1`
+
+### stroke-unique
+
+similar to study, but the protocol and script to run a specific task or study with patients e.g.: `stroke-tasks`
 
 ### tool-unique
 
@@ -21,6 +25,7 @@ a software package to control a specific piece of hardware, e.g. `ctrl-localite`
 ### app-unique
 
 a software package to convert data from this device into LSL, e.g. `app-verniersl`
+
 
 ### Various
 
