@@ -1,5 +1,7 @@
 Several kinds of repositories live in the translational neurosurgery organization. Their type is indicated by the first particle of their name, followed by their unique name.
 
+Please try to follow this naming-scheme. 
+
 ### study-unique
 
 the protocol and script to run a specific study, e.g.: `study-breathing-fes`, `study-inauditas-1`
@@ -22,4 +24,4 @@ a software package to convert data from this device into LSL, e.g. `app-verniers
 
 ### Various
 
-Additionally, there is a set of repositories which follow a different naming convention for no good reason, e.g. `pyreiz` or `LuckyLoop`.
+Additionally, there is a set of repositories which follow a different naming convention. sometimes for no good reason, but more often because they overlap or are tricky to sort into one of the other categories. Examples are `pyreiz` or `LuckyLoop`.
