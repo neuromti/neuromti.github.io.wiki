@@ -9,7 +9,7 @@ the protocol and script to run a specific study with healthy subjects, e.g.: `st
 ### stroke-unique
 
 similar to study, but the protocol and script to run a specific task or study with patients e.g.: `stroke-tasks`
-signifies a whole family, e.g. `dbs-unique`, `adhs-unique`, etc.
+signifies a whole family, e.g. `parkinson-unique`, `adhs-unique`, etc.
 
 
 ### task-unique
