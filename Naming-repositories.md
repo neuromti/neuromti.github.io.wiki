@@ -10,9 +10,17 @@ the protocol and script to run a specific study with healthy subjects, e.g.: `st
 
 similar to study, but the protocol and script to run a specific task or study with patients e.g.: `stroke-tasks`
 
+### study-unique
+
+the protocol and script to run a specific study with healthy subjects, e.g.: `study-breathing-fes`, `study-inauditas-1`
+
+### task-unique
+
+the protocol and script to run a specific task, which could be used across multiple studies, e.g.: `task-breathing-feedback`
+
 ### tool-unique
 
-a toolbox for a specific task, loading a file format, e.g.: `tool-libeep`
+a toolbox for a specific computational demand or infrastructure, loading a file format, e.g.: `tool-libeep`
 
 ### analysis-unique
 
