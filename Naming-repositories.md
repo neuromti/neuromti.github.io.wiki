@@ -9,10 +9,8 @@ the protocol and script to run a specific study with healthy subjects, e.g.: `st
 ### stroke-unique
 
 similar to study, but the protocol and script to run a specific task or study with patients e.g.: `stroke-tasks`
+signifies a whole family, e.g. `dbs-unique`, `adhs-unique`, etc.
 
-### study-unique
-
-the protocol and script to run a specific study with healthy subjects, e.g.: `study-breathing-fes`, `study-inauditas-1`
 
 ### task-unique
 
