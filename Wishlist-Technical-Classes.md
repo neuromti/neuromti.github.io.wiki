@@ -7,4 +7,5 @@ Just click [edit](https://github.com/translationalneurosurgery/translationalneur
 - Unit-Testing with basics with pytest
 - Iterator Tricks
 - Creating and Manipulating Numpy Arrays
-- 
+- Methods for Time series analysis
+-
