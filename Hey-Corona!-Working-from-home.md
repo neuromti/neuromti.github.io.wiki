@@ -1,6 +1,6 @@
 Dear Team
 
-Due to corona, there might be the case that the lab is forced to work remotely from home.
+Due to corona, there <s>might be</s> is now  the case that the lab is forced to work remotely from home.
 
 Because science is inherently project-based, and projects are funded with fixed durations, losing productivity can often not be offset.
 Therefore i assume everyone is interested to keep their productivity high. Consider the following ideas for preparations:
