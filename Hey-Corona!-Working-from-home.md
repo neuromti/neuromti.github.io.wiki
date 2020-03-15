@@ -7,7 +7,7 @@ Therefore i assume everyone is interested to keep their productivity high. Consi
 
 ## Presence in the lab until 20.4.2020
 
-Until further notice, we will carry out our tasks in home office as far as possible. On the part of the clinic and faculty management, all business trips to Germany and abroad are strictly prohibited; even business trips that have already been approved should no longer be undertaken. All experiments on subjects and patients will be postponed until further notice.
+Until further notice, we will **carry out our tasks in home office as far as possible**. On the part of the clinic and faculty management, all business trips to Germany and abroad are strictly prohibited; even business trips that have already been approved should no longer be undertaken. All experiments on subjects and patients will be postponed until further notice.
 
 If tasks have to be carried out in the office/laboratory (e.g. preparation of experiments/measurements, programming of devices etc.), this is still possible. However, try to organize this in such a way that more than one person does not stay in the same room for a longer period of time. Please make sure that there is appropriate regular ventilation and disinfection. Please wash your hands thoroughly before and after using all equipment in the office and laboratory. Please coordinate internally who wants to use which rooms and for how long. However, if someone has a cough or a cold, has been in risk areas or has contact with people who have been there, please do not come into the office/laboratory.
 
