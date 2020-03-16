@@ -66,6 +66,9 @@ If you are primarily working on documents, there are also the following browser 
 
 A sensible approach is using USB-sticks or a mobile HDD for larger data files. If you need one, check by at my office.
 If you plan to take data home, we have to consider data privacy. A technically easy solution would be password-protected zip-files: https://www.techadvisor.co.uk/how-to/security/how-password-protect-zip-files-3680791/
+If you need to transport data on an external hard drive and don't know how to encrypt it:
+The following solution is very convenient https://www.howtogeek.com/115955/how-to-quickly-encrypt-removable-storage-devices-with-ubuntu/
+
 Yet, storing data outside of the lab has legal ramifications, so please have a 1:1 chat with me first, and prepare a short signed statement, which data you need and why this is necessary.
 
 ## Lack of PC at home
