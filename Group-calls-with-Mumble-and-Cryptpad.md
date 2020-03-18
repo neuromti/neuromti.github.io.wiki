@@ -18,6 +18,10 @@ To keep the group call organized please use the chat in the following way:
 # Cryptpad
 In order to use the cryptpad just visit pad.hyteck.de . There you can select which type of pad you want. In most cases this is `Rich text`. You can use the pad for group calls, to work together on shared documents and to work on your own.
 
+In order to share the cryptpad with others just copy the URL from the address bar and send it to those who should join. For collaborative editing it makes sense to set your name. You can do this by creating an account or by clicking the pencil button next to "Anonymous" on the user list.
+
+If you want to use the chat, simply click on the chat bubbles in the upper left corner
+
 # Mumble
 
 In order to use mumble you need to download a client: https://www.mumble.info/download/. For Ubuntu this is as easy as `sudo apt install mumble` . The client is available for all platforms. If you need help with the installation pleas message me!
