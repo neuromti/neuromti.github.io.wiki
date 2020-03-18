@@ -1,12 +1,18 @@
 Hi,
 I set up a Mumble server and a Cryptpad. This widely used combination for group calls. The idea is, that there is a moderation that leads through the agenda and picks people that are allowed to speak. If people in the call want to speak the indicate that in the chat. Agreement and Questions are also indicated in the Chat of the Cryptpad.
 
-`To keep the group call organized please use the chat in the following way:`
+To keep the group call organized please use the chat in the following way:
+
 `++  = I  like/ I agree`
+
 `-- = I don’t like/ I disagree `
+
 `* = Put me on stack/ I want to talk want to talk`
+
 `DR = I have information that is immediately important`
+
 `? = I have a question `
+
 `??? = I don’t understand, please repeat?`
 
 # Cryptpad
