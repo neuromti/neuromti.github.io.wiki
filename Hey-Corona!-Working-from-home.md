@@ -5,7 +5,7 @@ Due to corona, there <s>might be</s> is now  the case that the lab is forced to 
 Because science is inherently project-based, and projects are funded with fixed durations, losing productivity can often not be offset.
 Therefore i assume everyone is interested to keep their productivity high. Consider the following ideas for preparations:
 
-## Presence in the lab until 20.4.2020
+## Presence in the lab until 04.05.2020
 
 Until further notice, we will **carry out our tasks in home office as far as possible**. On the part of the clinic and faculty management, all business trips to Germany and abroad are strictly prohibited; even business trips that have already been approved should no longer be undertaken. All experiments on subjects and patients will be postponed until further notice.
 
