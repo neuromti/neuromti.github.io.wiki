@@ -19,9 +19,7 @@ Consider the following suggestions: https://blog.hubspot.com/marketing/productiv
 
 ## Communication
 
-There is email, but that is not good for chats, questions or meetings. Instead, rely on our slack channels:
-- chats https://app.slack.com/client/TQ1ECGRKN/DQ1U98JPP
-- video calls (supported on chrome or the standalone desktop app): https://slack.com/intl/en-de/help/articles/115003498363-Slack-Calls--the-basics#get-started
+There is email, but that is not good for chats, questions or meetings. Instead, rely on our  MS teams tenant.
 
 ## Direct Remote Access
 
